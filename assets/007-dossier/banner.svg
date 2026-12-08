@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="007Kutay — License to Engineer">
+<defs>
+  <clipPath id="frame"><rect x="0" y="0" width="1000" height="270" rx="8"/></clipPath>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0.54" stop-color="#ffffff"/>
+    <stop offset="0.76" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="270" fill="#ffffff"/>
+  <!-- Gun barrel: concentric rings -->
+  <circle cx="830" cy="135" r="133" fill="#f9f9f9" stroke="#e6e6e6" stroke-width="1.5"/>
+  <circle cx="830" cy="135" r="112" fill="#f5f5f5" stroke="#dedede" stroke-width="1"/>
+  <circle cx="830" cy="135" r="91"  fill="#eeeeee" stroke="#d3d3d3" stroke-width="1"/>
+  <circle cx="830" cy="135" r="70"  fill="#e6e6e6" stroke="#c6c6c6" stroke-width="1.5"/>
+  <circle cx="830" cy="135" r="50"  fill="#dadada" stroke="#b6b6b6" stroke-width="1.5"/>
+  <!-- Rifling arcs (suggest spiral twist inside barrel) -->
+  <path d="M830 86 Q886 111 886 135 Q886 159 830 184 Q866 159 866 135 Q866 111 830 86" fill="#d4d4d4" stroke="#bbb" stroke-width="0.5"/>
+  <path d="M830 86 Q774 111 774 135 Q774 159 830 184 Q794 159 794 135 Q794 111 830 86" fill="#d4d4d4" stroke="#bbb" stroke-width="0.5"/>
+  <circle cx="830" cy="135" r="30"  fill="#c8c8c8" stroke="#a0a0a0" stroke-width="2"/>
+  <circle cx="830" cy="135" r="14"  fill="#b2b2b2" stroke="#888888" stroke-width="2"/>
+  <circle cx="830" cy="135" r="5"   fill="#777777"/>
+  <!-- Agent silhouette -->
+  <g fill="#555555" transform="translate(821,104) scale(0.63)">
+    <circle cx="10" cy="7" r="9"/>
+    <path d="M0 21 L20 21 L25 52 L18 54 L16 37 L16 62 L21 84 L9 84 L4 62 L4 84 L-7 84 L-3 62 L-3 37 L-6 54 L-13 52Z"/>
+  </g>
+  <!-- Gradient overlay: white left, transparent right -->
+  <rect width="1000" height="270" fill="url(#fade)"/>
+  <!-- Text -->
+  <text x="35" y="37" font-family="monospace" font-size="12" letter-spacing="4" fill="#999999">PERSONNEL FILE / 007</text>
+  <text x="32" y="153" font-family="Georgia,serif" font-size="95" font-weight="bold" font-style="italic" fill="#111111">007Kutay</text>
+  <text x="40" y="191" font-family="Arial,sans-serif" font-size="16" letter-spacing="7" fill="#333333">LICENSE TO ENGINEER</text>
+  <path d="M40 200 H122" stroke="#8B0000" stroke-width="3"/>
+</g>
+</svg>

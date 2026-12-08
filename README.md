@@ -1,111 +1,75 @@
 <div align="center">
-  <img src="./banner.svg" alt="007Kutay" width="100%"/>
-</div>
 
-<br/>
+![007Kutay — License to Engineer](assets/007-dossier/banner.svg)
 
-<div align="center">
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=FFFFFF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%7C+Licence+to+Code;Building+scalable+REST+APIs;Designing+clean+database+architectures;Shipping+AI-driven+automation+systems;Turning+user+needs+into+working+software" alt="Typing SVG"/>
-</a>
-
-📍 Turkey &nbsp;•&nbsp; 🎓 Computer Engineering &nbsp;•&nbsp; 💼 Open to internships & junior roles
+**KUTAY NECDET ŞEN** · COMPUTER ENGINEERING · ISTANBUL / TÜRKİYE
 
 </div>
 
 ---
 
-### 👤 Agent Dossier
+### 01 / AGENT DOSSIER
+
+| Personnel record | Details |
+| :--- | :--- |
+| Name | Kutay Necdet Şen |
+| Codename | **007Kutay** |
+| Division | Computer Engineering |
+| Base of operations | Istanbul, Türkiye |
 
 Computer Engineering student. Full-stack operative. Before writing code full-time, I worked as a **sales advisor** — that experience taught me something many developers learn late: software exists to solve real people's problems. I bring that user-first mindset into every mission I ship.
 
-```js
-const agent = {
-  codename    : "007Kutay",
-  status      : "Active",
-  division    : ["Full-Stack Web", "Mobile Dev", "AI Automation"],
-  weapons     : {
-    backend  : ["Node.js", "Python", "REST APIs"],
-    database : ["PostgreSQL", "SQLite"],
-    frontend : ["React", "Vanilla JS", "HTML/CSS"],
-  },
-  clearance          : "LICENCE TO CODE",
-  currentMission     : "System design & scalable architectures",
-};
-```
+---
+
+### 02 / Q BRANCH — TECHNICAL ARSENAL
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F4F4F4?style=flat-square&logo=javascript&logoColor=111111) ![Python](https://img.shields.io/badge/Python-F4F4F4?style=flat-square&logo=python&logoColor=111111) ![Node.js](https://img.shields.io/badge/Node.js-F4F4F4?style=flat-square&logo=nodedotjs&logoColor=111111) ![Express](https://img.shields.io/badge/Express-F4F4F4?style=flat-square&logo=express&logoColor=111111) ![React](https://img.shields.io/badge/React-F4F4F4?style=flat-square&logo=react&logoColor=111111) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F4F4F4?style=flat-square&logo=postgresql&logoColor=111111) ![SQLite](https://img.shields.io/badge/SQLite-F4F4F4?style=flat-square&logo=sqlite&logoColor=111111) ![HTML5](https://img.shields.io/badge/HTML5-F4F4F4?style=flat-square&logo=html5&logoColor=111111) ![CSS3](https://img.shields.io/badge/CSS3-F4F4F4?style=flat-square&logo=css3&logoColor=111111) ![Git](https://img.shields.io/badge/Git-F4F4F4?style=flat-square&logo=git&logoColor=111111) ![GitHub](https://img.shields.io/badge/GitHub-F4F4F4?style=flat-square&logo=github&logoColor=111111)
 
 ---
 
-### ⚙️ Gadget Arsenal
+### 03 / MISSION ARCHIVE
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+| Operation | Mission Brief | Stack |
+| :--- | :--- | :--- |
+| 001 | **[Flux-Door](https://github.com/007Kutay/Flux-door)** — Nightclub guest & PR management platform; three-role system (PR · Door · Admin) · [flux-door.com](https://flux-door.com) | Node.js · SQLite · Vanilla JS |
+| 002 | **[SkiBase](https://github.com/007Kutay/skibase)** — Real-time weather & resort maps for Turkey's top 4 ski mountains · [skibase.vercel.app](https://skibase.vercel.app) | React 19 · MapLibre · Vercel |
 
 ---
 
-### 🎯 Active Missions
-
-| Operation | Intel | Tech |
-|-----------|-------|------|
-| **[Flux-Door](https://github.com/007Kutay/Flux-door)** | Nightclub guest & PR management platform — three-role system (PR · Door · Admin), live at flux-door.com | Node.js · SQLite · Vanilla JS |
-| **[SkiBase](https://github.com/007Kutay/skibase)** | Real-time weather & resort maps for Turkey's top 4 ski mountains — live at skibase.vercel.app | React 19 · MapLibre · Vercel |
-
-> Every mission is built with clean architecture, readable code, and real-world usability.
-
----
-
-### 📡 Field Intelligence
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=007Kutay&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=007Kutay&layout=compact&theme=github_dark&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=007Kutay&theme=github-dark-blue&hide_border=true"/>
-</div>
-
----
-
-### 🔫 Current Objective
-
-- 🔭 Building production-ready full-stack & mobile applications
-- 🧠 Deepening AI integration into everyday software
-- 🌱 Learning system design, testing, and CI/CD best practices
-- 🤝 Contributing to open-source and collaborative team projects
-
----
-
-### 📡 Contact HQ
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/kutaynecdetşen/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:kutaysen56@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/007Kutay"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-Always open to internships, collaborations, and conversations about tech. Feel free to reach out.
-
-<br/>
+### 04 / FIELD INTELLIGENCE
 
 <div align="center">
 
-*— "The name's Kutay. 007Kutay." —*
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=007Kutay&show_icons=true&theme=default&hide_border=true&count_private=true&icon_color=111111&title_color=111111&text_color=555555)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=007Kutay&layout=compact&theme=default&hide_border=true&title_color=111111&text_color=555555)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=007Kutay&theme=default&hide_border=true&background=FFFFFF&ring=222222&fire=8B0000&currStreakLabel=222222&sideLabels=555555&dates=777777)
 
 </div>
 
+[View live GitHub activity →](https://github.com/007Kutay)
+
+> Stats via github-readme-stats.vercel.app and streak-stats.demolab.com — availability may vary.
+
+---
+
+### 05 / CURRENT DIRECTIVES
+
+- Building production-ready full-stack & mobile applications
+- Deepening AI integration into everyday software
+- Learning system design, testing, and CI/CD best practices
+- Contributing to open-source and collaborative team projects
+
+---
+
+### 06 / SECURE COMMUNICATIONS
+
+[GitHub](https://github.com/007Kutay) · [LinkedIn](https://www.linkedin.com/in/kutaynecdet%C5%9Fen/) · [Email](mailto:kutaysen56@gmail.com)
+
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:111111&height=100&section=footer" width="100%"/>
+
+![007Kutay — End of transmission](assets/007-dossier/footer.svg)
+
 </div>
